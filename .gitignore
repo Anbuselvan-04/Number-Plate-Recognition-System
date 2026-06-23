@@ -1,0 +1,13 @@
+anpr_env/
+paddle_env/
+paddle_env copy/
+__pycache__/
+outputs/
+models/
+
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.pt
+*.pth
